@@ -108,7 +108,7 @@ countries |>
                 accent = "tomato") +
   theme(legend.position = c(0.8, 0.2),
         panel.grid.minor = element_blank(),
-        panel.grid.maor = element_line(linetype = "dashed",
+        panel.grid.major = element_line(linetype = "dashed",
                                        color = "black"))
 
 install.packages("systemfonts")
